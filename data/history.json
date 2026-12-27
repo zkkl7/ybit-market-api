@@ -1,114 +1,7 @@
 {
   "version": "RADAR-HISTORY-V1",
-  "updatedAt": "2026-12-27T14:32:06.941Z",
+  "updatedAt": "2026-12-27T19:43:54.395Z",
   "snapshots": [
-    {
-      "fetchedAt": "2026-12-25T22:51:21Z",
-      "scannedAt": "2026-12-25T22:51:21.092Z",
-      "candidates": [
-        {
-          "symbol": "GWEIUSDT",
-          "direction": "LONG",
-          "candidateState": "ENTRY_NOW",
-          "candidateQuality": 100,
-          "finalCandidateScore": 91.3,
-          "entrySignal": "BREAKOUT_ENTRY",
-          "timingScore": 100,
-          "timingRiskFlags": [
-            "24H_WARM"
-          ],
-          "entryStage": "CONFIRMED",
-          "executionTier": "MIXED",
-          "v45EntrySignal": "BREAKOUT_CONFIRMED",
-          "priceConfirmScore": 52,
-          "executionScore": 54,
-          "strictReclaim": false,
-          "nearReclaim": false,
-          "microPersistence": "PERSISTENT",
-          "lateConfirmationRisk": false,
-          "priceResponseWeak": false,
-          "exhaustionRisk": false,
-          "comfortState": "FAST",
-          "comfortFlags": [],
-          "cvdBias": "BULLISH",
-          "orderFlowBias": "BULLISH",
-          "micropriceBias": "NEUTRAL",
-          "obiScore": -0.0036,
-          "invalidationReason": "KEY_LEVEL_NOT_RECLAIMED",
-          "v46RiskFlags": [
-            "KEY_LEVEL_NOT_RECLAIMED"
-          ],
-          "v45RunnerPotential": "MEDIUM",
-          "v45DataFreshness": {
-            "collectedAt": 1798239081127,
-            "orderFlowStatus": "ok",
-            "orderFlowSourceAt": 1798239081029,
-            "orderFlowSampleCount": 876,
-            "orderBookStatus": "ok",
-            "orderBookSourceAt": 1798239081110,
-            "orderBookAgeMs": 17,
-            "orderBookDepthLevels": 20
-          },
-          "price": 0.01861,
-          "oi15mPct": 1.37,
-          "oi30mPct": 2.67,
-          "oi1hPct": 6.46,
-          "crossConfirmation": "CONFIRMED",
-          "marketType": "CRYPTO_PERP"
-        },
-        {
-          "symbol": "SUPERUSDT",
-          "direction": "SHORT",
-          "candidateState": "RETEST_ENTRY",
-          "candidateQuality": 72.3,
-          "finalCandidateScore": 68.4,
-          "entrySignal": "RETEST_ENTRY",
-          "timingScore": 100,
-          "timingRiskFlags": [
-            "SHORT_FUNDING_CROWDED"
-          ],
-          "entryStage": "CONFIRMED",
-          "executionTier": "MIXED",
-          "v45EntrySignal": "RETEST_CONFIRMED",
-          "priceConfirmScore": 81,
-          "executionScore": 91,
-          "strictReclaim": true,
-          "nearReclaim": true,
-          "microPersistence": "PERSISTENT",
-          "lateConfirmationRisk": false,
-          "priceResponseWeak": false,
-          "exhaustionRisk": false,
-          "comfortState": "FAST",
-          "comfortFlags": [],
-          "cvdBias": "BEARISH",
-          "orderFlowBias": "BEARISH",
-          "micropriceBias": "BULLISH",
-          "obiScore": 0.124,
-          "invalidationReason": "MICROPRICE_OPPOSES_DIRECTION;AGGRESSIVE_FLOW_ABSORBED",
-          "v46RiskFlags": [
-            "MICROPRICE_OPPOSES_DIRECTION",
-            "AGGRESSIVE_FLOW_ABSORBED"
-          ],
-          "v45RunnerPotential": "LOW",
-          "v45DataFreshness": {
-            "collectedAt": 1798239081127,
-            "orderFlowStatus": "ok",
-            "orderFlowSourceAt": 1798239073923,
-            "orderFlowSampleCount": 217,
-            "orderBookStatus": "ok",
-            "orderBookSourceAt": 1798239080799,
-            "orderBookAgeMs": 328,
-            "orderBookDepthLevels": 20
-          },
-          "price": 0.10205,
-          "oi15mPct": 0.54,
-          "oi30mPct": 2.9,
-          "oi1hPct": 2.68,
-          "crossConfirmation": "CONFIRMED",
-          "marketType": "CRYPTO_PERP"
-        }
-      ]
-    },
     {
       "fetchedAt": "2026-12-26T02:57:57Z",
       "scannedAt": "2026-12-26T02:57:56.540Z",
@@ -1470,6 +1363,167 @@
           "oi30mPct": 1,
           "oi1hPct": 0.86,
           "crossConfirmation": "CONFIRMED",
+          "marketType": "CRYPTO_PERP"
+        }
+      ]
+    },
+    {
+      "fetchedAt": "2026-12-27T19:43:50Z",
+      "scannedAt": "2026-12-27T19:43:49.766Z",
+      "candidates": [
+        {
+          "symbol": "HOMEUSDT",
+          "direction": "LONG",
+          "candidateState": "ENTRY_NOW",
+          "candidateQuality": 90.5,
+          "finalCandidateScore": 83.4,
+          "entrySignal": "NO_CHASE",
+          "timingScore": 73,
+          "timingRiskFlags": [
+            "PRICE_1H_EXTENDED",
+            "24H_WARM"
+          ],
+          "entryStage": "PROBE",
+          "executionTier": "MIXED",
+          "v45EntrySignal": "NO_CHASE",
+          "priceConfirmScore": 69,
+          "executionScore": 61,
+          "strictReclaim": true,
+          "nearReclaim": true,
+          "microPersistence": "OPPOSING",
+          "lateConfirmationRisk": true,
+          "priceResponseWeak": false,
+          "exhaustionRisk": false,
+          "comfortState": "WAIT",
+          "comfortFlags": [
+            "LATE_CONFIRMATION_SHADOW"
+          ],
+          "cvdBias": "BEARISH",
+          "orderFlowBias": "BEARISH",
+          "micropriceBias": "BEARISH",
+          "obiScore": -0.0497,
+          "invalidationReason": "ORDER_FLOW_OPPOSES_DIRECTION;MICROPRICE_OPPOSES_DIRECTION",
+          "v46RiskFlags": [
+            "ORDER_FLOW_OPPOSES_DIRECTION",
+            "MICROPRICE_OPPOSES_DIRECTION"
+          ],
+          "v45RunnerPotential": "LOW",
+          "v45DataFreshness": {
+            "collectedAt": 1798400629795,
+            "orderFlowStatus": "ok",
+            "orderFlowSourceAt": 1798400629741,
+            "orderFlowSampleCount": 1000,
+            "orderBookStatus": "ok",
+            "orderBookSourceAt": 1798400629803,
+            "orderBookAgeMs": 0,
+            "orderBookDepthLevels": 20
+          },
+          "price": 0.009401,
+          "oi15mPct": 0.4,
+          "oi30mPct": 1.45,
+          "oi1hPct": 1.38,
+          "crossConfirmation": "CONFIRMED",
+          "marketType": "CRYPTO_PERP"
+        },
+        {
+          "symbol": "STRNUSDT",
+          "direction": "LONG",
+          "candidateState": "RETEST_ENTRY",
+          "candidateQuality": 86.7,
+          "finalCandidateScore": 80.3,
+          "entrySignal": "RETEST_ENTRY",
+          "timingScore": 100,
+          "timingRiskFlags": [],
+          "entryStage": "CONFIRMED",
+          "executionTier": "MIXED",
+          "v45EntrySignal": "RETEST_CONFIRMED",
+          "priceConfirmScore": 90,
+          "executionScore": 92,
+          "strictReclaim": true,
+          "nearReclaim": true,
+          "microPersistence": "PERSISTENT",
+          "lateConfirmationRisk": false,
+          "priceResponseWeak": true,
+          "exhaustionRisk": false,
+          "comfortState": "WAIT",
+          "comfortFlags": [
+            "PRICE_RESPONSE_WEAK_SHADOW"
+          ],
+          "cvdBias": "BULLISH",
+          "orderFlowBias": "BULLISH",
+          "micropriceBias": "BULLISH",
+          "obiScore": 0.2161,
+          "invalidationReason": "WIDE_SPREAD",
+          "v46RiskFlags": [
+            "WIDE_SPREAD"
+          ],
+          "v45RunnerPotential": "MEDIUM",
+          "v45DataFreshness": {
+            "collectedAt": 1798400629795,
+            "orderFlowStatus": "ok",
+            "orderFlowSourceAt": 1798400618510,
+            "orderFlowSampleCount": 207,
+            "orderBookStatus": "ok",
+            "orderBookSourceAt": 1798400629875,
+            "orderBookAgeMs": 0,
+            "orderBookDepthLevels": 20
+          },
+          "price": 0.0496,
+          "oi15mPct": 1.17,
+          "oi30mPct": 1.79,
+          "oi1hPct": 3.24,
+          "crossConfirmation": "CONFIRMED",
+          "marketType": "CRYPTO_PERP"
+        },
+        {
+          "symbol": "MAGMAUSDT",
+          "direction": "SHORT",
+          "candidateState": "ENTRY_NOW",
+          "candidateQuality": 79.8,
+          "finalCandidateScore": 74.3,
+          "entrySignal": "BREAKOUT_ENTRY",
+          "timingScore": 94,
+          "timingRiskFlags": [
+            "PRICE_WARM",
+            "PRICE_15M_WARM"
+          ],
+          "entryStage": "CONFIRMED",
+          "executionTier": "CLEAN",
+          "v45EntrySignal": "BREAKOUT_CONFIRMED",
+          "priceConfirmScore": 100,
+          "executionScore": 100,
+          "strictReclaim": true,
+          "nearReclaim": true,
+          "microPersistence": "PERSISTENT",
+          "lateConfirmationRisk": true,
+          "priceResponseWeak": false,
+          "exhaustionRisk": false,
+          "comfortState": "WAIT",
+          "comfortFlags": [
+            "LATE_CONFIRMATION_SHADOW"
+          ],
+          "cvdBias": "BEARISH",
+          "orderFlowBias": "BEARISH",
+          "micropriceBias": "BEARISH",
+          "obiScore": 0.0435,
+          "invalidationReason": null,
+          "v46RiskFlags": [],
+          "v45RunnerPotential": "LOW",
+          "v45DataFreshness": {
+            "collectedAt": 1798400629795,
+            "orderFlowStatus": "ok",
+            "orderFlowSourceAt": 1798400629604,
+            "orderFlowSampleCount": 1000,
+            "orderBookStatus": "ok",
+            "orderBookSourceAt": 1798400629904,
+            "orderBookAgeMs": 0,
+            "orderBookDepthLevels": 20
+          },
+          "price": 0.4625,
+          "oi15mPct": 2.21,
+          "oi30mPct": 2.34,
+          "oi1hPct": 7.33,
+          "crossConfirmation": "MIXED",
           "marketType": "CRYPTO_PERP"
         }
       ]
