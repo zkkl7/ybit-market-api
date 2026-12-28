@@ -1,6 +1,6 @@
 {
   "version": "V46-EVENT-LEDGER-2",
-  "updatedAt": "2026-12-28T06:26:07.306Z",
+  "updatedAt": "2026-12-28T17:47:38.276Z",
   "rules": {
     "lifecycleKey": "symbol+direction until invalidated and 45m cooldown",
     "setupAnchor": "firstSeenAt+firstSeenPrice",
@@ -501833,8 +501833,8 @@
       "confirmationType": null,
       "confirmationDelayMin": null,
       "confirmationLostAt": null,
-      "lifecycleStatus": "ACTIVE",
-      "cooldownUntil": null,
+      "lifecycleStatus": "COOLDOWN",
+      "cooldownUntil": "2026-12-28T18:30:24.183Z",
       "lastEntrySignal": "BREAKOUT_ENTRY",
       "lastSeenPrice": 0.5604,
       "lastExecutionTier": "MIXED",
